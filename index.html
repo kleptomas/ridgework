@@ -174,7 +174,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
 @media(max-width:640px){.grid,.pricing,.steps,.bento{grid-template-columns:1fr}.feature{grid-column:span 1;padding:28px}.bento .wide{grid-column:span 1}section{padding:46px 0}.hero{padding:56px 0 30px}nav.links{display:none}.tool .row{grid-template-columns:1fr}.sticky-cta .lbl{display:none}.drop{padding:28px}}
 
 /* four doors + return hooks */
-.doors{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:16px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
 .door{text-align:left;cursor:pointer;font:inherit;color:var(--text);width:100%}
 .door .lane-dot{width:14px;height:14px;border-radius:50%;display:inline-block;margin-bottom:16px}
 .door.sites{border-top:5px solid var(--lane-sites)} .door.packs{border-top:5px solid var(--lane-packs)}
@@ -214,8 +214,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
   <div class="wrap nav">
     <a class="brand" href="#top"><span class="mark">R</span><span>Ridgework<small>Devon Gillespie · Worldwide</small></span></a>
     <nav class="links" aria-label="Main">
-      <a href="#tools">Free tools</a><a href="#packs">Packs</a><a href="#websites">Websites</a>
-      <a href="#drop">Weekly drop</a><a href="#channels">Channels</a><a href="#contact">Contact</a>
+      <a href="#doors">Businesses</a><a href="#packs">Packs</a><a href="#websites">Websites</a>
+      <a href="#shop">Shop</a><a href="#channels">Vibe</a><a href="#food-truck">Food Truck</a><a href="#contact">Contact</a>
     </nav>
     <a class="btn btn-primary" href="https://devonista38.gumroad.com/">Shop the packs</a>
   </div>
@@ -248,13 +248,14 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
   <!-- FOUR DOORS -->
   <section id="doors" style="padding-top:26px">
     <div class="wrap">
-      <div class="sec-head reveal"><div class="kicker">One house, four doors</div>
+      <div class="sec-head reveal"><div class="kicker">One house, every business</div>
       <h2>Pick a door. Everything behind it is Ridgework.</h2></div>
       <div class="doors" id="doorsGrid">
         <button class="card door sites reveal" type="button" data-lane="sites" aria-pressed="false"><span class="lane-dot" style="background:var(--lane-sites)"></span><h3>Beale Built Sites</h3><p>Websites for businesses worldwide — free homepage preview, built remotely, honest pricing from $349, care plans after launch.</p><p style="margin-top:14px;color:#fff;font-weight:900">Estimate my site →</p></button>
         <button class="card door packs reveal" type="button" data-lane="packs" aria-pressed="false"><span class="lane-dot" style="background:var(--lane-packs)"></span><h3>Packs &amp; Ebooks</h3><p>Review pack, operator packs, kids activities — instant downloads from $7.</p><p style="margin-top:14px;color:#fff;font-weight:900">Shop packs →</p></button>
         <button class="card door truck reveal" type="button" data-lane="truck" aria-pressed="false"><span class="lane-dot" style="background:var(--lane-truck)"></span><h3>Food Truck</h3><p>I Found It Here, LLC — pre-launch in Arlington / Memphis. Menu + first stops announced here.</p><p style="margin-top:14px;color:#fff;font-weight:900">Truck board →</p></button>
         <button class="card door vibe reveal" type="button" data-lane="vibe" aria-pressed="false"><span class="lane-dot" style="background:var(--lane-vibe)"></span><h3>Vibe</h3><p>Vibe Films, Vibe News TV, Gillespie's Star Kids, TikTok @slimjr00.</p><p style="margin-top:14px;color:#fff;font-weight:900">Watch →</p></button>
+        <a class="card door reveal" href="#shop" style="text-decoration:none"><span class="lane-dot" style="background:var(--accent)"></span><h3>Shop — Coming Soon</h3><p>New Ridgework shop in prep. Name and products announced here when ready.</p><p style="margin-top:14px;color:#fff;font-weight:900">Shop board →</p></a>
       </div>
     </div>
   </section>
@@ -491,7 +492,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
         <article class="card channel reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v9a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7"/></svg></div><div><h3>Vibe News TV</h3><p class="handle">YouTube · @VibeNewsLive</p><p>News-style coverage and stories that matter to the culture.</p><a class="facade" href="https://www.youtube.com/@VibeNewsLive" target="_blank" rel="noopener">▶ Watch Vibe News TV</a></div></article>
         <article class="card channel reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z"/></svg></div><div><h3>Gillespie's Star Kids</h3><p class="handle">YouTube · @GillespiesStarKids</p><p>Kid-friendly songs, learning and fun.</p><a class="facade" href="https://www.youtube.com/@GillespiesStarKids" target="_blank" rel="noopener">▶ Watch Star Kids</a></div></article>
         <article class="card channel reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg></div><div><h3>TikTok</h3><p class="handle">@slimjr00</p><p>Short clips, reactions and behind-the-scenes moments.</p><a class="facade" href="https://www.tiktok.com/@slimjr00" target="_blank" rel="noopener">▶ Watch on TikTok</a></div></article>
-        <article class="card channel reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.4"/></svg></div><div><h3>Pinterest</h3><p class="handle">@devonsantana</p><p>Pins for the packs, kids' activities and operator ideas.</p></div></article>
+        <article class="card channel reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.4"/></svg></div><div><h3>Pinterest</h3><p class="handle">@devonsantana</p><p>Pins for the packs, kids' activities and operator ideas.</p><a class="facade" href="https://www.pinterest.com/devonsantana/" target="_blank" rel="noopener">▶ See pins</a></div></article>
         <article class="card channel wide reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 9h-13z"/><path d="M8 20a1.6 1.6 0 1 0 0-.01M17 20a1.6 1.6 0 1 0 0-.01"/></svg></div><div><h3>Gumroad Store</h3><p class="handle">devonista38.gumroad.com</p><p>Every pack in one place, ready to download.</p><a class="btn" href="https://devonista38.gumroad.com/">Open store →</a></div></article>
       </div>
     </div>
@@ -522,6 +523,18 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
           <a class="btn btn-primary" href="mailto:devonsantana@gmail.com?subject=I%20Found%20It%20Here%20food%20truck">Email about the truck</a>
         </div>
         <p class="dim" style="margin-top:16px">Building your own truck? The <a href="https://devonista38.gumroad.com/l/kozzvu" style="color:#fff;font-weight:850">$29 Food Truck Operator Pack</a> shares the operator tools I use to get ready.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP / DROPSHIP SLOT: swap in business name + products when plan arrives -->
+  <section id="shop">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="kicker">New business · In prep</div>
+        <h2 id="shopName">Shop — name coming soon.</h2>
+        <p id="shopBlurb">A new Ridgework shop is being set up. Products, prices and ordering will be announced here — nothing is for sale in this section yet.</p>
+        <div class="cta-row"><a class="btn" href="mailto:devonsantana@gmail.com?subject=Shop%20-%20keep%20me%20posted">Keep me posted</a></div>
       </div>
     </div>
   </section>
@@ -589,7 +602,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
 
 <footer>
   <div class="wrap foot">
-    <div><strong style="color:#fff">Ridgework</strong> · Devon Gillespie · Beale Built Sites by Ridgework · Vibe Films · Vibe News TV · Gillespie's Star Kids · I Found It Here, LLC</div>
+    <div><strong style="color:#fff">Ridgework</strong> · Devon Gillespie · Beale Built Sites by Ridgework · Vibe Films · Vibe News TV · Gillespie's Star Kids · I Found It Here, LLC · Shop (coming soon)</div>
     <div><a href="https://devonista38.gumroad.com/">devonista38.gumroad.com</a> · <a href="mailto:devonsantana@gmail.com">devonsantana@gmail.com</a></div>
   </div>
 </footer>
@@ -600,7 +613,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
   <a class="btn" href="#websites">Free site preview</a>
 </div>
 <nav class="bottom-bar" aria-label="Quick">
-  <a href="#estimator">Estimate</a><a href="#packs">Packs</a><a href="#drop">Friday drop</a><a href="#channels">Vibe</a><a href="#contact">Contact</a>
+  <a href="#doors">Businesses</a><a href="#packs">Packs</a><a href="#websites">Websites</a><a href="#channels">Vibe</a><a href="#contact">Contact</a>
 </nav>
 <div class="toast" id="toast" role="status"></div>
 
